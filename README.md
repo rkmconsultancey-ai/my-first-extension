@@ -3,7 +3,7 @@
 A browser extension that changes page colors and connects to my custom website.
 
 ## 📌 Extension Details
-* **Extension ID (Local):** `paste-your-32-character-id-here`
+* **Extension ID (Local):** `gmgnhdhdeimdibbgfbmndkdjkmcnnkdp`
 * **Extension ID (Web Store):** *Not published yet*
 * **Current Version:** `1.0`
 * **Target Browsers:** Chrome, Edge, Brave (Manifest V3)
