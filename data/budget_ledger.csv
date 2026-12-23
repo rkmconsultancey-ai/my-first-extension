@@ -1,0 +1,4 @@
+Project_ID,Project_Name,Phase,Task,Estimated_Kshs,Actual_Kshs,Variance_Kshs,Status
+RKM-PRJ-021,my-first-extension,Phase 1: Scaffolding,FHS Structure & Git Init,5000,5000,0,Completed
+RKM-PRJ-021,my-first-extension,Phase 2: Core Build,Primary Logic & Data Engine,12500,0,12500,Planned
+RKM-PRJ-021,my-first-extension,Phase 3: UI & Audit,Frontend & ODP Audit Spec,7500,0,7500,Planned
